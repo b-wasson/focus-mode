@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Site Blocked — Focus Mode</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #1a1a2e;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #e0e0e0;
+    }
+
+    .card {
+      text-align: center;
+      max-width: 400px;
+      padding: 40px 32px;
+    }
+
+    .icon { font-size: 52px; margin-bottom: 20px; }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #e94560;
+      margin-bottom: 10px;
+    }
+
+    .domain {
+      font-size: 15px;
+      color: #888;
+      margin-bottom: 8px;
+      word-break: break-all;
+    }
+
+    p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 24px;
+      background: #e94560;
+      color: #fff;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+    }
+
+    .btn:hover { background: #c73652; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">🎯</div>
+    <h1>Stay Focused</h1>
+    <div class="domain" id="domain"></div>
+    <p>This site is blocked while Focus Mode is active.<br>You can disable it from the extension popup.</p>
+    <button class="btn" id="back-btn">Go Back</button>
+  </div>
+  <script src="blocked.js"></script>
+</body>
+</html>
